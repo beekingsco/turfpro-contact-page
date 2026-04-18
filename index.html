@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bryan Irwin | Turf Pro Landscape Design</title>
+  <meta name="description" content="Contact page for Bryan Irwin at Turf Pro Landscape Design.">
+  <style>
+    :root {
+      --bg1: #0c1b12;
+      --bg2: #1f4d2e;
+      --card: rgba(255,255,255,.12);
+      --text: #f5f7f2;
+      --muted: #d6dfd2;
+      --accent: #b7d468;
+      --line: rgba(255,255,255,.14);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text);
+      background: linear-gradient(180deg, var(--bg1), var(--bg2));
+      min-height: 100vh;
+    }
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 28px 18px 40px;
+    }
+    .hero, .section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .hero {
+      overflow: hidden;
+      text-align: center;
+      padding: 30px 22px 28px;
+      box-shadow: 0 18px 60px rgba(0,0,0,.25);
+    }
+    .photo {
+      width: 132px;
+      height: 132px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid rgba(255,255,255,.24);
+      box-shadow: 0 10px 30px rgba(0,0,0,.25);
+    }
+    h1 {
+      margin: 16px 0 4px;
+      font-size: 34px;
+      line-height: 1.1;
+    }
+    .role {
+      margin: 0;
+      color: var(--muted);
+      font-size: 18px;
+    }
+    .company {
+      margin: 8px 0 0;
+      color: var(--accent);
+      font-weight: 700;
+      letter-spacing: .02em;
+    }
+    .actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 22px;
+    }
+    .btn {
+      display: block;
+      text-decoration: none;
+      text-align: center;
+      padding: 16px 18px;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 17px;
+    }
+    .btn-primary {
+      background: var(--accent);
+      color: #13210f;
+    }
+    .btn-secondary {
+      background: rgba(255,255,255,.1);
+      color: var(--text);
+      border: 1px solid var(--line);
+    }
+    .section {
+      margin-top: 18px;
+      padding: 22px 18px;
+    }
+    .section h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+    }
+    .item {
+      padding: 14px 0;
+      border-top: 1px solid var(--line);
+    }
+    .item:first-of-type { border-top: 0; padding-top: 0; }
+    .label {
+      color: var(--muted);
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: .08em;
+      margin-bottom: 4px;
+    }
+    .value, .value a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 18px;
+      word-break: break-word;
+    }
+    .socials {
+      display: grid;
+      gap: 10px;
+    }
+    .small { color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <img class="photo" src="./bryan.jpg" alt="Bryan Irwin">
+      <h1>Bryan Irwin</h1>
+      <p class="role">Landscape Design and Outdoor Living</p>
+      <p class="company">Turf Pro Landscape Design</p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./bryan.vcf" download="Bryan-Irwin.vcf">Add Contact</a>
+        <a class="btn btn-secondary" href="tel:+19037144010">Call Bryan</a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Contact</h2>
+      <div class="item">
+        <div class="label">Mobile</div>
+        <div class="value"><a href="tel:+19037144010">(903) 714-4010</a></div>
+      </div>
+      <div class="item">
+        <div class="label">Office</div>
+        <div class="value"><a href="tel:+19033683648">(903) 368-3648</a></div>
+      </div>
+      <div class="item">
+        <div class="label">Email</div>
+        <div class="value"><a href="mailto:bryan@turfprotx.com">bryan@turfprotx.com</a></div>
+      </div>
+      <div class="item">
+        <div class="label">Website</div>
+        <div class="value"><a href="https://turfprotx.com">turfprotx.com</a></div>
+      </div>
+      <div class="item">
+        <div class="label">Mailing Address</div>
+        <div class="value">P.O. Box 1529<br>Canton, Texas 75103</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <h2>Social</h2>
+      <div class="socials">
+        <a class="btn btn-secondary" href="https://www.instagram.com/turfprotx/">Instagram</a>
+        <a class="btn btn-secondary" href="https://www.facebook.com/TurfProLandscapeDesign">Facebook</a>
+        <a class="btn btn-secondary" href="https://www.tiktok.com/@turfprotx">TikTok</a>
+      </div>
+      <p class="small">Scan, view Bryan’s details, then tap Add Contact to save him to your phone.</p>
+    </div>
+  </div>
+</body>
+</html>
