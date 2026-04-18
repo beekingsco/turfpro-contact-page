@@ -23,6 +23,7 @@
     .photo-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:blur(24px) brightness(.65); transform:scale(1.15); }
     .photo { position:relative; z-index:1; width:100%; height:100%; object-fit:contain; display:block; transform:scale(1.02); transform-origin:center 35%; }
     .body { padding:12px 12px 14px; }
+    .logo-overlay { position:absolute; left:50%; bottom:10px; transform:translateX(-50%); z-index:2; max-width:140px; width:42%; filter:drop-shadow(0 10px 18px rgba(0,0,0,.35)); }
     .logo { display:block; margin:0 auto 10px; max-width:150px; width:100%; height:auto; }
     h1 { margin:0; font-size:22px; text-align:center; }
     .role { margin:2px 0 0; text-align:center; color:var(--muted); font-size:14px; }
@@ -49,9 +50,8 @@
 <body>
   <div class="wrap">
     <div class="card">
-      <div class="photo-wrap"><img class="photo-bg" src="./bryan.jpg" alt=""><img class="photo" src="./bryan.jpg" alt="Bryan Irwin"></div>
+      <div class="photo-wrap"><img class="photo-bg" src="./bryan.jpg" alt=""><img class="photo" src="./bryan.jpg" alt="Bryan Irwin"><img class="logo-overlay" src="./turfpro_logo.png" alt="Turf Pro Landscape Design"></div>
       <div class="body">
-        <img class="logo" src="./turfpro_logo.png" alt="Turf Pro Landscape Design">
         <h1>Bryan Irwin</h1>
         <div class="role">Landscape Design and Outdoor Living</div>
         <div class="company">Turf Pro Landscape Design</div>
