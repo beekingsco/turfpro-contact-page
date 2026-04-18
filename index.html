@@ -7,167 +7,98 @@
   <meta name="description" content="Contact page for Bryan Irwin at Turf Pro Landscape Design.">
   <style>
     :root {
-      --bg1: #0c1b12;
-      --bg2: #1f4d2e;
-      --card: rgba(255,255,255,.12);
-      --text: #f5f7f2;
-      --muted: #d6dfd2;
-      --accent: #b7d468;
-      --line: rgba(255,255,255,.14);
+      --bg1: #16331f;
+      --bg2: #28593a;
+      --gold: #d8c06a;
+      --text: #f6fbf2;
+      --muted: #d2e1d1;
+      --card: rgba(255,255,255,.1);
+      --line: rgba(255,255,255,.12);
     }
     * { box-sizing: border-box; }
-    body {
-      margin: 0;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      color: var(--text);
-      background: linear-gradient(180deg, var(--bg1), var(--bg2));
-      min-height: 100vh;
-    }
-    .wrap {
-      max-width: 720px;
-      margin: 0 auto;
-      padding: 28px 18px 40px;
-    }
-    .hero, .section {
-      background: var(--card);
-      border: 1px solid var(--line);
-      border-radius: 28px;
-      backdrop-filter: blur(14px);
-      -webkit-backdrop-filter: blur(14px);
-    }
-    .hero {
-      overflow: hidden;
-      text-align: center;
-      padding: 30px 22px 28px;
-      box-shadow: 0 18px 60px rgba(0,0,0,.25);
-    }
-    .photo {
-      width: 132px;
-      height: 132px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 4px solid rgba(255,255,255,.24);
-      box-shadow: 0 10px 30px rgba(0,0,0,.25);
-    }
-    h1 {
-      margin: 16px 0 4px;
-      font-size: 34px;
-      line-height: 1.1;
-    }
-    .role {
-      margin: 0;
-      color: var(--muted);
-      font-size: 18px;
-    }
-    .company {
-      margin: 8px 0 0;
-      color: var(--accent);
-      font-weight: 700;
-      letter-spacing: .02em;
-    }
-    .actions {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-      margin-top: 22px;
-    }
-    .btn {
-      display: block;
-      text-decoration: none;
-      text-align: center;
-      padding: 16px 18px;
-      border-radius: 16px;
-      font-weight: 700;
-      font-size: 17px;
-    }
-    .btn-primary {
-      background: var(--accent);
-      color: #13210f;
-    }
-    .btn-secondary {
-      background: rgba(255,255,255,.1);
-      color: var(--text);
-      border: 1px solid var(--line);
-    }
-    .section {
-      margin-top: 18px;
-      padding: 22px 18px;
-    }
-    .section h2 {
-      margin: 0 0 14px;
-      font-size: 20px;
-    }
-    .item {
-      padding: 14px 0;
-      border-top: 1px solid var(--line);
-    }
-    .item:first-of-type { border-top: 0; padding-top: 0; }
-    .label {
-      color: var(--muted);
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: .08em;
-      margin-bottom: 4px;
-    }
-    .value, .value a {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 18px;
-      word-break: break-word;
-    }
-    .socials {
-      display: grid;
-      gap: 10px;
-    }
-    .small { color: var(--muted); font-size: 14px; }
+    body { margin:0; color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:linear-gradient(180deg,var(--bg2),var(--bg1)); min-height:100vh; }
+    .wrap { max-width:520px; margin:0 auto; padding:8px; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:28px; overflow:hidden; backdrop-filter:blur(14px); -webkit-backdrop-filter:blur(14px); box-shadow:0 18px 60px rgba(0,0,0,.28); }
+    .photo-wrap { position:relative; width:100%; aspect-ratio:1/0.62; overflow:hidden; background:#1f3627; }
+    .photo-bg { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:blur(24px) brightness(.65); transform:scale(1.15); }
+    .photo { position:relative; z-index:1; width:100%; height:100%; object-fit:contain; display:block; transform:scale(1.02); transform-origin:center 35%; }
+    .body { padding:12px 12px 14px; }
+    .logo { display:block; margin:0 auto 10px; max-width:150px; width:100%; height:auto; }
+    h1 { margin:0; font-size:22px; text-align:center; }
+    .role { margin:2px 0 0; text-align:center; color:var(--muted); font-size:14px; }
+    .company { margin:4px 0 10px; text-align:center; color:var(--gold); font-weight:800; font-size:14px; }
+    .actions { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+    .btn { border:0; text-decoration:none; text-align:center; padding:12px 10px; border-radius:16px; font-weight:800; font-size:15px; display:flex; align-items:center; justify-content:center; gap:8px; }
+    .primary { background:linear-gradient(135deg,var(--gold),#ede3a8); color:#2d2507; }
+    .secondary { background:rgba(255,255,255,.1); color:var(--text); border:1px solid var(--line); }
+    .grid { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:10px; }
+    .pill { background:rgba(255,255,255,.08); border:1px solid var(--line); border-radius:16px; padding:12px; text-decoration:none; color:var(--text); min-height:60px; display:flex; flex-direction:column; justify-content:center; }
+    .pill b { font-size:13px; color:var(--muted); margin-bottom:4px; }
+    .pill span { font-size:13px; line-height:1.15; }
+    .icons { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-top:10px; }
+    .iconBtn { background:rgba(255,255,255,.08); border:1px solid var(--line); border-radius:16px; color:var(--text); text-decoration:none; text-align:center; padding:8px 2px; font-size:12px; font-weight:700; }
+    .icon { width:20px; height:20px; margin:0 auto 6px; display:block; stroke:currentColor; fill:none; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; }
+    .modal-backdrop { position:fixed; inset:0; background:rgba(8,20,12,.72); display:none; align-items:center; justify-content:center; padding:20px; z-index:50; }
+    .modal { max-width:460px; width:100%; background:#173022; border:1px solid rgba(255,255,255,.14); border-radius:24px; padding:20px; }
+    .modal h3 { margin:0 0 8px; }
+    .modal p, .modal li { color:var(--muted); line-height:1.4; }
+    .modal ol { padding-left:20px; margin:10px 0 0; }
+    .modal-actions { display:grid; gap:10px; margin-top:16px; }
   </style>
 </head>
 <body>
   <div class="wrap">
-    <div class="hero">
-      <img class="photo" src="./bryan.jpg" alt="Bryan Irwin">
-      <h1>Bryan Irwin</h1>
-      <p class="role">Landscape Design and Outdoor Living</p>
-      <p class="company">Turf Pro Landscape Design</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="./bryan.vcf" download="Bryan-Irwin.vcf">Add Contact</a>
-        <a class="btn btn-secondary" href="tel:+19037144010">Call Bryan</a>
+    <div class="card">
+      <div class="photo-wrap"><img class="photo-bg" src="./bryan.jpg" alt=""><img class="photo" src="./bryan.jpg" alt="Bryan Irwin"></div>
+      <div class="body">
+        <img class="logo" src="./turfpro_logo.png" alt="Turf Pro Landscape Design">
+        <h1>Bryan Irwin</h1>
+        <div class="role">Landscape Design and Outdoor Living</div>
+        <div class="company">Turf Pro Landscape Design</div>
+        <div class="actions">
+          <a class="btn primary" href="./bryan.vcf" download><svg class="icon" viewBox="0 0 24 24"><path d="M12 3v12"></path><path d="m7 10 5 5 5-5"></path><path d="M5 21h14"></path></svg>Add Contact</a>
+          <button class="btn secondary" type="button" onclick="openTextBryan()"><svg class="icon" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>Text Bryan</button>
+        </div>
+        <div class="grid">
+          <a class="pill" href="tel:+19037144010"><b>Phone</b><span>(903) 714-4010</span></a>
+          <a class="pill" href="mailto:bryan@turfprotx.com"><b>Email</b><span>bryan@turfprotx.com</span></a>
+        </div>
+        <a class="pill" style="margin-top:10px; min-height:unset;" href="https://turfprotx.com"><b>Website</b><span>turfprotx.com</span></a>
+        <div class="pill" style="margin-top:10px; min-height:unset;"><b>Address</b><span>P.O. Box 1529, Canton, TX 75103</span></div>
+        <div class="icons">
+          <a class="iconBtn" href="https://www.facebook.com/TurfProLandscapeDesign"><svg class="icon" viewBox="0 0 24 24"><path d="M15 8h3V4h-3c-3 0-5 2-5 5v3H7v4h3v4h4v-4h3l1-4h-4V9c0-.6.4-1 1-1z"></path></svg>Facebook</a>
+          <a class="iconBtn" href="https://www.instagram.com/turfprotx/"><svg class="icon" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r=".5"></circle></svg>IG</a>
+          <a class="iconBtn" href="https://www.tiktok.com/@turfprotx"><svg class="icon" viewBox="0 0 24 24"><path d="M14 4v9.5a3.5 3.5 0 1 1-3.5-3.5"></path><path d="M14 4c1 2 2.5 3 5 3"></path></svg>TikTok</a>
+          <a class="iconBtn" href="tel:+19033683648"><svg class="icon" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.35 1.78.68 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.25a2 2 0 0 1 2.11-.45c.84.33 1.72.56 2.62.68A2 2 0 0 1 22 16.92z"></path></svg>Office</a>
+        </div>
       </div>
-    </div>
-
-    <div class="section">
-      <h2>Contact</h2>
-      <div class="item">
-        <div class="label">Mobile</div>
-        <div class="value"><a href="tel:+19037144010">(903) 714-4010</a></div>
-      </div>
-      <div class="item">
-        <div class="label">Office</div>
-        <div class="value"><a href="tel:+19033683648">(903) 368-3648</a></div>
-      </div>
-      <div class="item">
-        <div class="label">Email</div>
-        <div class="value"><a href="mailto:bryan@turfprotx.com">bryan@turfprotx.com</a></div>
-      </div>
-      <div class="item">
-        <div class="label">Website</div>
-        <div class="value"><a href="https://turfprotx.com">turfprotx.com</a></div>
-      </div>
-      <div class="item">
-        <div class="label">Mailing Address</div>
-        <div class="value">P.O. Box 1529<br>Canton, Texas 75103</div>
-      </div>
-    </div>
-
-    <div class="section">
-      <h2>Social</h2>
-      <div class="socials">
-        <a class="btn btn-secondary" href="https://www.instagram.com/turfprotx/">Instagram</a>
-        <a class="btn btn-secondary" href="https://www.facebook.com/TurfProLandscapeDesign">Facebook</a>
-        <a class="btn btn-secondary" href="https://www.tiktok.com/@turfprotx">TikTok</a>
-      </div>
-      <p class="small">Scan, view Bryan’s details, then tap Add Contact to save him to your phone.</p>
     </div>
   </div>
+  <div class="modal-backdrop" id="textModal" onclick="if(event.target===this) closeTextModal()">
+    <div class="modal">
+      <h3>How to send your contact card</h3>
+      <p>We’ll open a text to Bryan with a starter message. Then:</p>
+      <ol>
+        <li>Tap the <strong>+</strong> button in Messages</li>
+        <li>Choose <strong>Contact</strong></li>
+        <li>Select <strong>your own contact card</strong></li>
+        <li>Send it to Bryan</li>
+      </ol>
+      <div class="modal-actions">
+        <a class="btn primary" id="textBryanLink" href="#">Open Text Message</a>
+        <button class="btn secondary" type="button" onclick="closeTextModal()">Not now</button>
+      </div>
+    </div>
+  </div>
+  <script>
+    function openTextBryan() {
+      const message = encodeURIComponent('Hey Bryan, we met at Yellow Rose. My name is ');
+      document.getElementById('textBryanLink').href = `sms:+19037144010&body=${message}`;
+      document.getElementById('textModal').style.display = 'flex';
+    }
+    function closeTextModal() {
+      document.getElementById('textModal').style.display = 'none';
+    }
+  </script>
 </body>
 </html>
